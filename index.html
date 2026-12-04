@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dwall プライバシーとサポート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, plain, trustworthy — a well-set notice
+   IDEA: a brick wall at dusk, the app's own wall
+   PICTURE: a small wall with a few bricks removed, sky behind
+   COLOUR and TYPE: dusk indigo, brick white, warm sun accent; Zen Kaku Gothic New
+   LAYOUT: one calm column, wall band on top, section links, then text */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#12141c);--ink:light-dark(#1b1d26,#e9eaf0);--mute:light-dark(#5a5e6b,#a3a7b5);--line:light-dark(#e3e4ea,#2a2d3a);--sky1:#2c2f5a;--sky2:#c9746a;--brick:#f3efe9;--accent:light-dark(#b5543f,#e48a72)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+.hero{background:linear-gradient(180deg,var(--sky1),var(--sky2));color:#fff;padding:clamp(28px,5vw,56px) max(5vw,16px) 0}
+.hero-in{max-width:760px;margin:0 auto}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.1;margin:0 0 8px;font-weight:700;text-wrap:balance}
+.hero p{margin:0 0 24px;opacity:.9}
+.wall{display:block;width:100%;height:auto;max-width:760px;margin:0 auto}
+main{max-width:760px;margin:0 auto;padding:0 max(5vw,16px) 64px}
+nav.scroll{display:flex;gap:8px;padding:16px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;padding:10px 14px;border:1px solid var(--line);border-radius:999px;font-size:15px}
+nav a:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h2{font-size:26px;line-height:1.25;margin:48px 0 12px}
+h3{font-size:18px;margin:28px 0 6px}
+p,li{max-width:68ch}
+ul{padding-left:1.2em}
+.meta{color:var(--mute);font-size:14px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700}
+.mail{display:inline-block;font-weight:700;color:var(--accent);font-size:18px;overflow-wrap:anywhere}
+html{scroll-padding-top:24px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <h1>Dwall</h1>
+    <p>プライバシーポリシーとサポート</p>
+  </div>
+  <svg class="wall" viewBox="0 0 760 120" role="img" aria-label="一部のブロックが崩れたレンガの壁">
+    <defs><rect id="b" width="70" height="26" rx="3" fill="#f3efe9"/></defs>
+    <g id="rows"></g>
+  </svg>
+</header>
+<main>
+  <nav class="scroll" aria-label="ページ内リンク">
+    <a href="#privacy">プライバシーポリシー</a>
+    <a href="#support">サポート</a>
+  </nav>
+
+  <section id="privacy">
+    <h2>プライバシーポリシー</h2>
+    <p class="meta">制定日：2026年12月2日</p>
+    <p>Dwall（以下「本アプリ」）は、スマホを見る時間を自分で区切るためのアプリです。本アプリは、アカウント登録を必要とせず、開発者が利用者の個人情報を集めることはありません。使うデータはすべて、利用者のiPhoneの中で処理・保存されます。</p>
+
+    <h3>本アプリが使う情報</h3>
+    <table class="stack">
+      <thead><tr><th>情報</th><th>使う目的</th><th>保存・送信先</th></tr></thead>
+      <tbody>
+        <tr><td>スクリーンタイム（制限するアプリの選択、利用時間）</td><td>見ていい時間を数え、時間を使い切ったらアプリを制限するため</td><td>iPhoneの中だけ。AppleのScreen Time APIの仕組み上、開発者は内容を見ることができません</td></tr>
+        <tr><td>歩数</td><td>歩数のタスクが達成できたかを確かめるため</td><td>iPhoneの中だけ</td></tr>
+        <tr><td>だいたいの現在地</td><td>日の出・日の入りの時刻と天気に合わせて、背景の色を変えるため</td><td>iPhoneの中で計算します。天気を調べるときだけ、AppleのWeatherKitに送られます。開発者には送られません</td></tr>
+        <tr><td>ToDo、タスクの記録、日記・ニュースの感想</td><td>カレンダーで振り返るため</td><td>iPhoneの中だけ</td></tr>
+        <tr><td>通知</td><td>夜のロック前や、残り時間が少ないときに知らせるため</td><td>iPhoneの中で予約される通知です</td></tr>
+      </tbody>
+    </table>
+    <p>現在地と歩数は、利用者が許可した場合にだけ使います。許可はiPhoneの「設定」からいつでも取り消せます。</p>
+
+    <h3>第三者への提供</h3>
+    <p>本アプリは、広告や分析のためのツールを使っていません。利用者の情報を第三者に売ったり、渡したりすることはありません。天気の取得にはAppleのWeatherKitを使います。WeatherKitでの情報の扱いは、Appleのプライバシーポリシーに従います。</p>
+
+    <h3>外部サイトへのリンク</h3>
+    <p>ニュースのタスクでは、Yahoo!ニュースのページをブラウザで開きます。開いた先のサイトでの情報の扱いは、そのサイトのポリシーに従います。</p>
+
+    <h3>データの削除</h3>
+    <p>本アプリを削除すると、iPhoneの中に保存された記録はすべて消えます。開発者側に残るデータはありません。</p>
+
+    <h3>このポリシーの変更</h3>
+    <p>内容を変えるときは、このページを更新し、制定日の下に改定日を記します。</p>
+  </section>
+
+  <section id="support">
+    <h2>サポート</h2>
+    <p>使い方の質問、不具合の報告、ご意見は、下のメールアドレスまでお送りください。</p>
+    <p><span class="mail">dwallapp.official@gmail.com</span></p>
+    <p>不具合の報告には、お使いのiPhoneの機種、iOSのバージョン、起きたときの様子を書いていただけると助かります。</p>
+
+    <h3>よくある質問</h3>
+    <p><b>制限中のアプリから通知が来ません。</b><br>iOSの仕様で、制限中のアプリの通知は表示されません。壁を崩して制限が外れると、また届くようになります。</p>
+    <p><b>壁が出ている間、アプリを削除できません。</b><br>壁や夜のロックを途中で抜け出せないよう、その間はアプリの削除を止めています。壁が開いている時間なら、いつも通り削除できます。</p>
+    <p><b>制限するアプリを減らしたのに、すぐに反映されません。</b><br>アプリを外す変更は、次の日から反映されます。追加はすぐに反映されます。</p>
+  </section>
+</main>
+<script>
+{
+  const g=document.getElementById('rows');
+  const gone=new Set(['0-3','0-4','0-7','1-4','1-6','2-2']);
+  let out='';
+  for(let r=0;r<4;r++){
+    const off=r%2?-38:0;
+    for(let c=0;c<11;c++){
+      const x=off+c*76, y=8+r*30;
+      if(gone.has(r+'-'+c)) continue;
+      out+=`<use href="#b" x="${x}" y="${y}" opacity="${r===0?0.95:1}"/>`;
+    }
+  }
+  g.innerHTML=out;
+}
+</script>
+</body>
+</html>
